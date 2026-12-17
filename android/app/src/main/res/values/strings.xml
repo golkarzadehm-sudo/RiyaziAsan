@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Riyazi Asan</string>
+    <string name="title_activity_main">Riyazi Asan</string>
+    <string name="package_name">com.mahan.riyaziasan</string>
+    <string name="custom_url_scheme">com.mahan.riyaziasan</string>
+</resources>
